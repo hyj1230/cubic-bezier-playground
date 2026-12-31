@@ -42,7 +42,7 @@ python main.py
 | 开始 / 反向预览 | 点击 `GO!` |
 | 退出 | 关闭窗口 |
 
-控制点的横坐标被限制在 0~1 之间；纵坐标不做限制，因此可以做出超出 0~1 的 overshoot 缓动曲线。
+控制点的横坐标被限制在 0\~1 之间；纵坐标不做限制，因此可以做出超出 0\~1 的 overshoot 缓动曲线。
 
 ## 核心缓动
 
@@ -111,5 +111,3 @@ python -m unittest discover -s tests -v
 本项目采用与 INS-Transition 相同的 **GNU AGPL-3.0** 许可证，完整条款见 [LICENSE](LICENSE)。
 
 内嵌的 `third_party/INS_Transition` 来自 [hyj1230/INS-Transition](https://github.com/hyj1230/INS-Transition)（commit `839a98b`），同样使用 **AGPL-3.0**，见 [third_party/INS_Transition/LICENSE](third_party/INS_Transition/LICENSE)。
-
-`assets/fonts/HarmonyOS_Regular.ttf` 为项目使用者提供的字体文件；发布前请确认其字体许可。
