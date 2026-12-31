@@ -95,7 +95,7 @@ python -m unittest discover -s tests -v
 
 ## 与原项目的关系
 
-本项目由压缩包 `项目-555498` 重构而来。
+本项目由 [pygame非线性（贝塞尔曲线）](https://github.com/InverseSkyTeam/ins-creations-archive/tree/main/29968040/python-44777015) 重构而来。
 
 本次重构保留了原来的界面布局、操作手感和图片素材，但做了这些清理：
 
